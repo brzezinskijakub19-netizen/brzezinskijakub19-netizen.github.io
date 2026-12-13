@@ -1,0 +1,9 @@
+{
+  "name": "American Dream Remodeling Inc.",
+  "short_name": "American Dream",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f7f5f0",
+  "theme_color": "#282b29",
+  "icons": [{ "src": "/logo.png", "sizes": "any", "type": "image/png" }]
+}

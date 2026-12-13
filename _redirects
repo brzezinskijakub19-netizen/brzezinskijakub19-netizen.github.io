@@ -1,0 +1,14 @@
+# Old sitemap location -> new Astro sitemap
+/sitemap.xml                   /sitemap-index.xml                301
+# Likely alternate URLs -> canonical pages (the 6 live service URLs are unchanged)
+/services/bathroom-remodeling  /services/bathroom-renovation     301
+/services/bathroom-remodel     /services/bathroom-renovation     301
+/services/tile-installation    /services/bathroom-renovation     301
+/gallery                       /projects                         301
+/portfolio                     /projects                         301
+/estimate                      /contact                          301
+/free-estimate                 /contact                          301
+/about-us                      /about                            301
+/cost                          /remodeling-costs                 301
+/remodeling-cost               /remodeling-costs                 301
+/contact-us                    /contact                          301
